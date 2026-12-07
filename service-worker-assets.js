@@ -1,5 +1,5 @@
 self.assetsManifest = {
-  "version": "5dZQNMQ8",
+  "version": "CA2sYWkG",
   "assets": [
     {
       "hash": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=",
@@ -18,16 +18,16 @@ self.assetsManifest = {
       "url": "_content/Microsoft.AspNetCore.Components.WebAssembly.Authentication/AuthenticationService.js"
     },
     {
-      "hash": "sha256-uptFVzy3I+n7cw3rtOgszvwpTJOf5tLEGPl9QCmGk7I=",
-      "url": "_framework/AgentOrange.Client.eib4lfk5t3.wasm"
+      "hash": "sha256-LFhNGWmdYANXYOMltDC50sKLNaW3sJXsg7E/XW1p438=",
+      "url": "_framework/AgentOrange.Client.s40yz0i4sg.wasm"
     },
     {
-      "hash": "sha256-SZCNaFTz0kbmsAwjU5j91TCqT0o1IjcwDkLhwQCrsLI=",
-      "url": "_framework/AgentOrange.Contracts.jttnxmyaja.wasm"
+      "hash": "sha256-dB+q69SuV1lFBnXkPkBm1jtlHvGSIF0wl/BxUoSPg5g=",
+      "url": "_framework/AgentOrange.Contracts.442nhd3y6p.wasm"
     },
     {
-      "hash": "sha256-wFsdboBC+gmDGOkgw2lLlsfa7KMRYFeSdrEYNIpGb1I=",
-      "url": "_framework/AgentOrange.Web.our1pi2ke2.wasm"
+      "hash": "sha256-qK2i3jxnEIsYBwZKCfQBYqGOVjVZu8ubDwcRUZdQ71Y=",
+      "url": "_framework/AgentOrange.Web.kly6helzq3.wasm"
     },
     {
       "hash": "sha256-0ck05XQf7kfFFXDZmlgZk+rD2V7VjcdLph0/scyd6bA=",
@@ -230,6 +230,10 @@ self.assetsManifest = {
       "url": "_framework/blazor.webassembly.958z1vx7fr.js"
     },
     {
+      "hash": "sha256-7QnBIyfdJLTQoW36Sa7NV/fUP5aErmy4mnFEr+vP7ls=",
+      "url": "_framework/dotnet.7jeauckzrb.js"
+    },
+    {
       "hash": "sha256-X9HNNO0PWod7guUohAjrSJMj6QxYLCm+SljNYaT8Nho=",
       "url": "_framework/dotnet.native.3bptkeu1pi.wasm"
     },
@@ -240,10 +244,6 @@ self.assetsManifest = {
     {
       "hash": "sha256-6SBqDbLLy460Bxd7wMZoiO97hZfLTuF+HRhWT3elS7U=",
       "url": "_framework/dotnet.runtime.v2rwe8u38b.js"
-    },
-    {
-      "hash": "sha256-zxYs2NQBvuamWGTgSDW7T+J6fjWRr/NOjK6mlyDwMCI=",
-      "url": "_framework/dotnet.x4c78yq55h.js"
     },
     {
       "hash": "sha256-SZLtQnRc0JkwqHab0VUVP7T3uBPSeYzxzDnpxPpUnHk=",
@@ -278,8 +278,12 @@ self.assetsManifest = {
       "url": "icon-512.png"
     },
     {
-      "hash": "sha256-GzmduWIYGN+8omCj1c5sBVItN3OjfKVhCxLYymmlw2o=",
+      "hash": "sha256-CLQNwOR/tv0wNTA1Ip+aqXyYDnSsPL7wdsEtPqcFL7Y=",
       "url": "index.html"
+    },
+    {
+      "hash": "sha256-4YhJr8TWLG7/LVvgcvmJ2trvPJC0Dp1+SoSEvFGZDPY=",
+      "url": "js/auth-persistence.js"
     },
     {
       "hash": "sha256-Wsoxi4Fad8AjK+aj9x8I+0Vv/WcQrdq1HyWJnWCJbU8=",
