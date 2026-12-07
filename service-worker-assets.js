@@ -1,5 +1,5 @@
 self.assetsManifest = {
-  "version": "CA2sYWkG",
+  "version": "vYQcOcT0",
   "assets": [
     {
       "hash": "sha256-47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=",
@@ -18,16 +18,16 @@ self.assetsManifest = {
       "url": "_content/Microsoft.AspNetCore.Components.WebAssembly.Authentication/AuthenticationService.js"
     },
     {
-      "hash": "sha256-LFhNGWmdYANXYOMltDC50sKLNaW3sJXsg7E/XW1p438=",
-      "url": "_framework/AgentOrange.Client.s40yz0i4sg.wasm"
+      "hash": "sha256-ICJ7A6Aj7W4MtiwmXcewanH2Wk9qMPY6zhAaNDzsD9w=",
+      "url": "_framework/AgentOrange.Client.wws7ozp6gv.wasm"
     },
     {
-      "hash": "sha256-dB+q69SuV1lFBnXkPkBm1jtlHvGSIF0wl/BxUoSPg5g=",
-      "url": "_framework/AgentOrange.Contracts.442nhd3y6p.wasm"
+      "hash": "sha256-FtASfHxTPELtOVIHLUSLB1c1yKwT0emEq84Z9rvNphU=",
+      "url": "_framework/AgentOrange.Contracts.mlivchxptz.wasm"
     },
     {
-      "hash": "sha256-qK2i3jxnEIsYBwZKCfQBYqGOVjVZu8ubDwcRUZdQ71Y=",
-      "url": "_framework/AgentOrange.Web.kly6helzq3.wasm"
+      "hash": "sha256-Idcu13/8AJT9vzPX0Z//3tZP72blpctND9wJQiOcidE=",
+      "url": "_framework/AgentOrange.Web.b1z6ikhg68.wasm"
     },
     {
       "hash": "sha256-0ck05XQf7kfFFXDZmlgZk+rD2V7VjcdLph0/scyd6bA=",
@@ -182,8 +182,8 @@ self.assetsManifest = {
       "url": "_framework/System.ObjectModel.w18jimhwzq.wasm"
     },
     {
-      "hash": "sha256-MzQ9jKKLu3dCq+to3Qjyq8GZlP5kemnYC09ekqoztLE=",
-      "url": "_framework/System.Private.CoreLib.zcavqxj54h.wasm"
+      "hash": "sha256-gzO2RGnQmdPPr/7jXg/g++T+A/lJJNGZPRgBIVqKeuk=",
+      "url": "_framework/System.Private.CoreLib.52j43kmixq.wasm"
     },
     {
       "hash": "sha256-idm2ufNGf+j2/ePlPpWjF52Gm8F1DtnYPznIAT+tkfM=",
@@ -230,8 +230,8 @@ self.assetsManifest = {
       "url": "_framework/blazor.webassembly.958z1vx7fr.js"
     },
     {
-      "hash": "sha256-7QnBIyfdJLTQoW36Sa7NV/fUP5aErmy4mnFEr+vP7ls=",
-      "url": "_framework/dotnet.7jeauckzrb.js"
+      "hash": "sha256-z9ya2zlSyniwSTL8tYY4QHf9xeZb9Q2lxsikdbJFqDo=",
+      "url": "_framework/dotnet.dl30xo7mlk.js"
     },
     {
       "hash": "sha256-X9HNNO0PWod7guUohAjrSJMj6QxYLCm+SljNYaT8Nho=",
@@ -278,7 +278,7 @@ self.assetsManifest = {
       "url": "icon-512.png"
     },
     {
-      "hash": "sha256-CLQNwOR/tv0wNTA1Ip+aqXyYDnSsPL7wdsEtPqcFL7Y=",
+      "hash": "sha256-4n4tLofA4cwjTsrp4PVTC5CWqYxhaLobxwUgElHqZOM=",
       "url": "index.html"
     },
     {
